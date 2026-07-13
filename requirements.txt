@@ -1,0 +1,3 @@
+biopython==1.85
+numpy==2.3.5
+pandas==3.0.1

@@ -1,0 +1,5 @@
+biopython==1.85
+numpy==2.5.1
+pandas==3.0.1
+requests==2.32.5
+scipy==1.16.3
