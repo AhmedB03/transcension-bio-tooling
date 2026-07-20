@@ -1,10 +1,11 @@
-# Ignore proprietary startup data and structural coordinates
+# Ignore generated analysis data and structural coordinates
 outputs/phase1_results/
 outputs/phase2_results/
 
 # Ignore local virtual environments and caches
 **pycache**/
 .pytest_cache/
+.streamlit/*.log
 .env
 venv/
 .DS_Store
